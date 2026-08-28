@@ -1,0 +1,52 @@
+{
+  "username": "codezen01",
+  "repo": "codezen-assets",
+  "branch": "main",
+  "images": [
+    {
+      "name": "thieboudienne-terrasse.jpg",
+      "category": "Restaurants",
+      "path": "restaurants/thieboudienne-terrasse.jpg"
+    },
+    {
+      "name": "immo1.jpg",
+      "category": "Immobilier",
+      "path": "immobiliers/immo1.jpg"
+    },
+    {
+      "name": "event1.jpg",
+      "category": "Événementiel",
+      "path": "evenementiels/event1.jpg"
+    },
+    {
+      "name": "salon1.jpeg",
+      "category": "Salon",
+      "path": "salon/salon1.jpeg"
+    },
+    {
+      "name": "salon2.jpeg",
+      "category": "Salon",
+      "path": "salon/salon2.jpeg"
+    },
+    {
+      "name": "techs1.jpg",
+      "category": "Technologies",
+      "path": "techs/techs1.jpg"
+    },
+    {
+      "name": "techs2.jpg",
+      "category": "Technologies",
+      "path": "techs/techs2.jpg"
+    },
+    {
+      "name": "transport1.jpeg",
+      "category": "Transports",
+      "path": "transports/transport1.jpeg"
+    },
+    {
+      "name": "transport2.jpeg",
+      "category": "Transports",
+      "path": "transports/transport2.jpeg"
+    }
+  ]
+}
