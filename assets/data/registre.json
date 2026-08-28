@@ -4,24 +4,112 @@
   "branch": "main",
   "images": [
     {
-      "name": "thieboudienne-terrasse.jpg",
+      "name": "yassa-poulet-terrasse-sur-pilotis.jpg",
       "category": "Restaurants",
-      "path": "restaurants/thieboudienne-terrasse.jpg"
+      "path": "restaurants/yassa-poulet-terrasse-sur-pilotis.jpg"
     },
     {
-      "name": "immo1.jpg",
+      "name": "thieboudienne-terrasse-vue-mer.jpg",
+      "category": "Restaurants",
+      "path": "restaurants/thieboudienne-terrasse-vue-mer.jpg"
+    },
+    {
+      "name": "dessert-terrasse-vue-mer.jpg",
+      "category": "Restaurants",
+      "path": "restaurants/diner-lumineux-terrasse-dakaroise.jpg"
+    },
+    {
+      "name": "brochettes-poisson-grille-bord-plage.jpg",
+      "category": "Restaurants",
+      "path": "restaurants/brochettes-poisson-grille-bord-plage.jpg"
+    },
+    {
+      "name": "cour-grillades-medina-dakar-chez-mamy.jpg",
+      "category": "Restaurants",
+      "path": "restaurants/cour-grillades-medina-dakar-chez-mamy.jpg"
+    },
+    {
+      "name": "fast-food-moderne-dakaroise-burgers-local.jpg",
+      "category": "Restaurants",
+      "path": "restaurants/fast-food-moderne-dakaroise-burgers-local.jpg"
+    },
+    {
+      "name": "cantine-populaire-traditionnelle-chez-ndeye.jpg",
+      "category": "Restaurants",
+      "path": "restaurants/cantine-populaire-traditionnelle-chez-ndeye.jpg"
+    },
+    {
+      "name": "maquis-senegalais-authentique-grillades-rue.jpg",
+      "category": "Restaurants",
+      "path": "restaurants/maquis-senegalais-authentique-grillades-rue.jpg"
+    },
+    {
+      "name": "restaurant-gastronomique-dakar-luxe-vue-mer.jpg",
+      "category": "Restaurants",
+      "path": "restaurants/restaurant-gastronomique-dakar-luxe-vue-mer.jpg"
+    },
+    {
+      "name": "boulangerie-patisserie-artisanale-dakar-matin.jpg",
+      "category": "Restaurants",
+      "path": "restaurants/boulangerie-patisserie-artisanale-dakar-matin.jpg"
+    },
+    {
+      "name": "plateau-fruits-de-mer-terrasse-pecheur-gourmand.jpg",
+      "category": "Restaurants",
+      "path": "restaurants/plateau-fruits-de-mer-terrasse-pecheur-gourmand.jpg"
+    },
+    {
+      "name": "thiof-grille-terrasse-chez-fatou.jpg",
+      "category": "Restaurants",
+      "path": "restaurants/thiof-grille-terrasse-chez-fatou.jpg"
+    },
+
+
+    {
+      "name": "villa-litterale-senegal-bord-de-mer.jpg",
       "category": "Immobilier",
-      "path": "immobiliers/immo1.jpg"
+      "path": "immobiliers/villa-litterale-senegal-bord-de-mer.jpg"
     },
     {
-      "name": "event1.jpg",
-      "category": "Événementiel",
-      "path": "evenementiels/event1.jpg"
+      "name": "villa-moderne-contemporaine-toit-terrasse.jpg",
+      "category": "Immobilier",
+      "path": "immobiliers/villa-moderne-contemporaine-toit-terrasse.jpg"
     },
     {
-      "name": "salon1.jpeg",
-      "category": "Salon",
-      "path": "salon/salon1.jpeg"
+      "name": "interieur-lumineux-appartement-salon-ouvert.jpg",
+      "category": "Immobilier",
+      "path": "immobiliers/interieur-lumineux-appartement-salon-ouvert.jpg  "
+    },
+    {
+      "name": "immeuble-bureaux-architecture-futuriste-centre-ville.jpg",
+      "category": "Immobilier",
+      "path": "immobiliers/immeuble-bureaux-architecture-futuriste-centre-ville.jpg"
+    },
+    {
+      "name": "maison-traditionnelle-senegalaise-pierre-charme.jpg",
+      "category": "Immobilier",
+      "path": "immobiliers/maison-traditionnelle-senegalaise-pierre-charme.jpg"
+    },
+    {
+      "name": "residence-l-hirondelle-dakar-luxe.jpg",
+      "category": "Immobilier",
+      "path": "immobiliers/residence-l-hirondelle-dakar-luxe.jpg"
+    },
+    {
+      "name": "Chantier-Construction-Villa-Senegal.jpg",
+      "category": "Immobilier",
+      "path": "immobiliers/Chantier-Construction-Villa-Senegal.jpg"
+    },
+  
+    {
+      "name": "hall-residence-l-hirondelle-dakar-contemporain.jpg",
+      "category": "Immobilier",
+      "path": "immobiliers/hall-residence-l-hirondelle-dakar-contemporain.jpg"
+    },
+    {
+      "name": "interieur-villa-luxe-senegal-salon-bois.jpg",
+      "category": "Immobilier",
+      "path": "immobiliers/interieur-villa-luxe-senegal-salon-bois.jpg"
     },
     {
       "name": "salon2.jpeg",
@@ -29,9 +117,9 @@
       "path": "salon/salon2.jpeg"
     },
     {
-      "name": "techs1.jpg",
-      "category": "Technologies",
-      "path": "techs/techs1.jpg"
+      "name": "gamme-cosmetiques-naturels-teranga-karite-baobab.jpg",
+      "category": "Cosmétiques",
+      "path": "cosmetiques/gamme-cosmetiques-naturels-teranga-karite-baobab.jpg"
     },
     {
       "name": "techs2.jpg",
